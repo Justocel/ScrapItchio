@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import ast; [ast.parse\\(open\\(f\\).read\\(\\)\\) for f in ['Estructura.py','config.py','models.py','database.py','scraper.py','main.py']]; print\\('OK syntax'\\)\")"
+    ]
+  }
+}
